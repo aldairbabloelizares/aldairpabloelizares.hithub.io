@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Menú de Direcciones</title>
+  <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+  <div class="menu-container">
+    <div class="grid-direcciones">
+      <div class="fila fila1">
+        <button class="boton-opcion" id="arriba">
+          <img src="arriba.jpg" alt="Arriba">
+        </button>
+      </div>
+      <div class="fila fila2">
+        <button class="boton-opcion" id="izquierda">
+          <img src="izquierda.jpg" alt="Izquierda">
+        </button>
+        <div class="espacio-central"></div>
+        <button class="boton-opcion" id="derecha">
+          <img src="derecha.jpg" alt="Derecha">
+        </button>
+      </div>
+      <div class="fila fila3">
+        <button class="boton-opcion" id="abajo">
+          <img src="abajo.jpg" alt="Abajo">
+        </button>
+      </div>
+    </div>
+  </div>
+  <script>
+  document.getElementById("arriba").onclick = () => alert("Fuiste arriba");
+  document.getElementById("abajo").onclick = () => alert("Fuiste abajo");
+  document.getElementById("izquierda").onclick = () => alert("Fuiste a la izquierda");
+  document.getElementById("derecha").onclick = () => alert("Fuiste a la derecha");
+</script>
+
+</body>
+</html>
